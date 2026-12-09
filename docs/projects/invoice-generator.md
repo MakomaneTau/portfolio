@@ -1,37 +1,15 @@
-# Invoice Generator
+# Real Is Rare Invoice Studio
 
-## Business Tooling & Automation
+An internal invoicing tool for [Real Is Rare Apparel](real-is-rare.md). It lets a single authorised operator prepare invoices in South African rand, preview them on an A4 layout, and download PDFs.
 
-Invoice Generator is a software project focused on a common business workflow: producing professional invoices without manually creating each document from scratch.
+## The workflow
 
-### Focus
+1. Create or reopen a draft, then enter customer details, line items and payment instructions.
+2. Review the invoice in a live preview with calculated totals.
+3. Finalise the invoice and download a PDF, or reopen a finalised record from history later.
 
-- Invoice creation
-- Structured business data
-- Document generation
-- Repeatable administrative workflows
-- TypeScript application development
+## Engineering decisions
 
-### Why I built it
+In-progress drafts are stored in the current browser. The Next.js application uses Firebase Authentication for sign-in and Firestore for finalised invoice history. The PDF download starts after the server archives the validated invoice, so the downloadable document has a corresponding history record.
 
-Small businesses often spend time repeating tasks that can be represented as structured data and automated.
-
-Invoice generation is a good example: customer details, products/services, quantities, prices, totals and invoice metadata can be captured once and transformed into a consistent document.
-
-### Engineering perspective
-
-```text
-Business workflow
-       ↓
-Structured data
-       ↓
-Application logic
-       ↓
-Generated business document
-```
-
-[View repository](https://github.com/MakomaneTau/invoice-generator){ .md-button }
-
-## Why this project matters
-
-This project connects software development with my interest in **business automation**—building small, useful systems that save people time and reduce manual work.
+[View source and setup](https://github.com/MakomaneTau/invoice-generator){ .md-button }

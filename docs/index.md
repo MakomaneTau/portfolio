@@ -1,68 +1,34 @@
 # Makomane Tau
 
-## Software Engineer | Full-Stack Developer
+**Computer Science graduate · Data Science Honours · Former AWS intern**
 
-I build practical software that connects technology with real-world problems.
+I build web applications and backend services. My projects include a student marketplace with a separate API, a Python voice assistant, and a live Shopify storefront. I’m interested in graduate opportunities across software engineering, data analytics and data science.
 
-My work spans **full-stack web applications, backend APIs, e-commerce and business tooling**. I enjoy taking an idea from requirements and architecture through implementation, testing and deployment.
+[Explore projects](projects/index.md){ .md-button .md-button--primary }
+[Contact](contact.md){ .md-button }
 
-<div class="grid cards" markdown>
-
--   :material-storefront-outline: **E-commerce**
-
-    Build and customise online stores and commerce experiences.
-
--   :material-api: **Full-Stack Applications**
-
-    Develop modern frontends, backend services and APIs.
-
--   :material-cog-outline: **Business Tools**
-
-    Turn repetitive workflows into useful software.
-
--   :material-database-outline: **Backend Engineering**
-
-    Design APIs, authentication, data models and integrations.
-
-</div>
-
-## Featured work
+## Featured projects
 
 ### Student Marketplace
-A full-stack marketplace platform built with a separate Next.js web application and Express API, using Supabase for authentication, PostgreSQL data and storage.
 
-[View Marketplace →](projects/marketplace.md)
+A marketplace for discovering products and services from student sellers. The Next.js web app and Express API handle catalogue search, listings, buyer and seller accounts, orders and messaging.
+
+[Read the Marketplace case study](projects/marketplace.md) · [Browse the API](https://github.com/MakomaneTau/marketplace-api)
+
+### AIVA
+
+A Python voice-assistant prototype that transcribes speech with Whisper, plays replies through Piper and lets users resume saved conversations.
+
+[Read the AIVA case study](projects/aiva.md)
 
 ### GlobeTalk
-An anonymous pen-pal platform featuring matchmaking, cultural profiles, delayed letters and moderation.
 
-[View GlobeTalk →](projects/globetalk.md)
+A final-year team project that recreates pen-pal correspondence with anonymous matching and delayed letters. I worked on reporting, backend tests and OpenAPI documentation.
 
-### Invoice Generator
-A business-focused tool for generating invoices and reducing repetitive administrative work.
+[Read the GlobeTalk case study](projects/globetalk.md)
 
-[View Invoice Generator →](projects/invoice-generator.md)
+### Real Is Rare Apparel
 
-### Ecommerce Website
-A custom Shopify theme project focused on creating an e-commerce experience around an independent clothing brand.
+A Shopify storefront for a South African streetwear brand and an internal invoice studio for the same business.
 
-[View Ecommerce Website →](projects/real-is-rare.md)
-
-## What I bring
-
-- JavaScript and TypeScript application development
-- React and Next.js frontend development
-- Node.js and Express backend development
-- REST API design
-- PostgreSQL/Supabase and Firebase
-- Authentication and access control
-- E-commerce development
-- Testing and developer tooling
-- Git/GitHub-based development
-
-## Let's build something useful
-
-I'm interested in **software engineering opportunities, freelance development and practical digital solutions for businesses**.
-
-[GitHub](https://github.com/MakomaneTau){ .md-button }
-[LinkedIn](https://www.linkedin.com/){ .md-button }
+[See the storefront work](projects/real-is-rare.md) · [See the invoice workflow](projects/invoice-generator.md)

@@ -1,24 +1,9 @@
-# About Me
+# About
 
-I'm a Computer Science graduate from the **University of the Witwatersrand** with a growing focus on software engineering.
+I’m Makomane Tau, a Computer Science graduate from the University of the Witwatersrand. I completed Honours in Data Science and interned at Amazon Web Services from December 2025 to February 2026.
 
-I enjoy building applications that solve practical problems and learning by working through the full development process—from understanding requirements and designing a solution to implementing, testing and deploying it.
+I’m interested in how software and data can solve everyday problems for people and businesses. In the [Student Marketplace](projects/marketplace.md), that meant designing how a catalogue, seller tools and a separate API fit together. On [GlobeTalk](projects/globetalk.md), a final-year team project, I contributed to reporting, server tests and API documentation.
 
-## What I'm interested in
+I’m exploring graduate roles in software engineering, data analytics and data science. I’m also open to freelance web development, Shopify and business automation projects.
 
-- Software engineering
-- Full-stack development
-- Backend systems and APIs
-- E-commerce technology
-- Business automation
-- Building products for real users
-
-## How I approach development
-
-I don't assume I know everything. I prefer to understand the problem, investigate available approaches and learn what I need to build the solution properly.
-
-My projects have pushed me into different areas of development, from Firebase and asynchronous messaging to PostgreSQL APIs, Docker, Shopify and business tooling.
-
-## Career
-
-I'm looking for opportunities where I can continue developing as a **software engineer**, while also remaining open to freelance projects and collaborations where I can build useful digital solutions.
+[Contact me](contact.md){ .md-button .md-button--primary }

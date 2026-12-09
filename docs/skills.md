@@ -1,53 +1,9 @@
 # Skills
 
-## Languages
-
-- JavaScript
-- TypeScript
-- HTML/CSS
-- SQL
-
-## Frontend
-
-- React
-- Next.js
-- Tailwind CSS
-
-## Backend
-
-- Node.js
-- Express
-- REST APIs
-
-## Data & Authentication
-
-- PostgreSQL
-- Supabase
-- Firebase / Firestore
-- Authentication and access control
-
-## Tools & Infrastructure
-
-- Git
-- GitHub
-- Docker
-- Supabase CLI
-- GitHub Actions
-- Netlify
-
-## Testing
-
-- Jest
-- Testing Library
-- Vitest
-- Supertest
-
-## E-commerce
-
-- Shopify
-- Liquid
-- Theme customisation
-
-## Engineering principles
-
-I value clear separation of concerns, maintainable code, security-conscious handling of credentials, testing important behaviour and practical solutions over unnecessary complexity.
+| Area | Skills | Where I used them |
+| --- | --- | --- |
+| Web development | TypeScript, JavaScript, React, Next.js, Tailwind CSS | [Student Marketplace](projects/marketplace.md) and [GlobeTalk](projects/globetalk.md) |
+| Backend and APIs | Node.js, Express, Python, FastAPI, REST, OpenAPI, authentication and access control | [Student Marketplace](projects/marketplace.md), [AIVA](projects/aiva.md) and [GlobeTalk](projects/globetalk.md) |
+| Data and storage | SQL, PostgreSQL, Supabase, Firestore and data modelling | [Student Marketplace](projects/marketplace.md) and [Invoice Studio](projects/invoice-generator.md) |
+| Testing and delivery | Vitest, Supertest, Jest, Testing Library, Docker and GitHub Actions | [Student Marketplace](projects/marketplace.md), [GlobeTalk](projects/globetalk.md) and this portfolio |
+| E-commerce | Shopify, Liquid, HTML, CSS and JavaScript | [Real Is Rare Apparel](projects/real-is-rare.md) |

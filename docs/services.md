@@ -1,23 +1,9 @@
-# Services
+# Freelance services
 
-I am interested in helping small businesses, independent brands and startups use software to solve practical problems.
+I’m open to projects with small businesses and independent brands.
 
-## Web Development
+- **Shopify storefronts.** Customise theme sections, product pages and collection layouts. [See the Real Is Rare storefront work](projects/real-is-rare.md).
+- **Web applications and APIs.** Build applications with account workflows, searchable catalogues or database-backed services. [See the Student Marketplace](projects/marketplace.md).
+- **Business automation.** Build internal tools for repeated administrative tasks such as invoice creation and document generation. [See Invoice Studio](projects/invoice-generator.md).
 
-Build responsive websites and web applications tailored to a business or product.
-
-## E-Commerce Development
-
-Help businesses establish and customise online stores, including Shopify theme development and storefront improvements.
-
-## Business Automation
-
-Turn repetitive manual processes into simple software workflows, such as invoice generation and internal tools.
-
-## Backend & API Development
-
-Build REST APIs, authentication flows, database-backed services and integrations.
-
-## A practical approach
-
-I start with the business problem, then determine what technology is actually needed. The goal is to build something useful, maintainable and appropriate for the business.
+[Get in touch](contact.md){ .md-button .md-button--primary }
