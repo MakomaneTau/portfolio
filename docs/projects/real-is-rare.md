@@ -1,32 +1,15 @@
 # Real Is Rare Apparel
 
-## Custom E-Commerce Experience
+I customised the Shopify storefront for a South African streetwear brand using the Atelier theme. The work focused on presenting clothing drops and collections while giving shoppers a clear route from campaign imagery to product pages.
 
-Real Is Rare Apparel is an e-commerce project built around a clothing brand, with the focus on customising the online shopping experience rather than relying entirely on a default store theme.
+## Storefront work
 
-### Technology
+- Drop announcements and editorial collection layouts give new releases a dedicated place on the home page.
+- The “Shop the look” section connects campaign imagery to individual product listings.
+- Product-page fit information and quick-add interactions support shopping decisions.
+- Liquid sections, blocks and JSON templates keep campaign content editable in Shopify’s theme editor.
 
-- Shopify
-- Liquid
-- HTML/CSS
-- JavaScript
+[Visit the live storefront](https://realisrareapparel.com/){ .md-button .md-button--primary }
+[Browse the theme source](https://github.com/MakomaneTau/real-is-rare-theme){ .md-button }
 
-### Focus
-
-- Custom storefront presentation
-- Brand-focused e-commerce design
-- Shopify theme development
-- Product-focused user experience
-- Adaptation of a commerce platform to a specific business
-
-### Business perspective
-
-An independent clothing brand needs more than a technically functional store. The storefront needs to communicate the brand, present products clearly and create a frictionless path from discovery to purchase.
-
-This project explores the intersection between **software development, e-commerce and business requirements**.
-
-[View repository](https://github.com/MakomaneTau/real-is-rare-theme){ .md-button }
-
-## Why this project matters
-
-This project demonstrates that I can work within an established platform such as Shopify while still using development skills to customise the experience for a specific business.
+The brand also has a separate [internal invoice studio](invoice-generator.md).
