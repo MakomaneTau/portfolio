@@ -1,33 +1,28 @@
-# Student Marketplace
+---
+title: Student Marketplace
+kind: Full-stack web application
+stack: TypeScript, Next.js, Express, PostgreSQL
+description: A searchable campus marketplace for students who buy and sell through busy WhatsApp groups.
+---
 
-Campus WhatsApp listings get buried in group chats. I built a dedicated marketplace where students can search for products and services and sellers can manage their listings.
+At university, I’d often have to scroll through a WhatsApp group to find something I’d seen for sale. I built Student Marketplace so I could search a catalogue, find the seller and arrange a purchase in one place.
 
-[Engineering documentation](https://makomanetau.github.io/marketplace-docs/){ .md-button .md-button--primary }
-[Web source](https://github.com/MakomaneTau/marketplace-web){ .md-button }
-[API source](https://github.com/MakomaneTau/marketplace-api){ .md-button }
+[Web app source](https://github.com/MakomaneTau/marketplace-web){ .primary }
+[API source](https://github.com/MakomaneTau/marketplace-api)
+[Technical docs](https://makomanetau.github.io/marketplace-docs/)
 
-## What the application supports
+## Two sides of the same order
 
-- Buyers can browse, search, filter and sort the catalogue, save favourites, and use ordering and messaging flows.
-- Sellers can manage shops, listings and product images.
-- The API also supports seller verification and admin moderation.
+A buyer can filter listings, save favourites, message a seller and choose delivery or campus pickup. A seller needs to manage inventory, images, pickup areas and order status. I split the work between a Next.js app for the screens and an Express API for the rules shared across them.
 
-## Architecture
+## How a request gets through
 
-The browser calls a same-origin Next.js route handler. Next.js retrieves the session from an HttpOnly cookie and forwards authenticated requests to the versioned Express API. The API handles application logic and uses Supabase for identity, PostgreSQL data and image storage.
+The web app sends requests to `/api/marketplace/*` on its own domain. A Next.js route handler reads the session from an HttpOnly cookie and forwards authenticated requests to Express. The API uses Supabase Auth for identity, PostgreSQL for records and Supabase Storage for product images.
 
-```mermaid
-flowchart TB
-  U["Buyer or seller"] --> W["Next.js web app"]
-  W --> G["Same-origin route handler"]
-  G -->|"Forwards authenticated requests"| A["Express API"]
-  A --> I["Supabase Auth"]
-  A --> D["PostgreSQL"]
-  A --> S["Supabase Storage"]
-```
+That split gives me one place to enforce who can edit a listing. It also means the web app and API have to agree on the shape of a request. I keep that contract in [OpenAPI](https://github.com/MakomaneTau/marketplace-api/blob/main/docs/openapi.yaml).
 
-## How to assess the implementation
+## What I test
 
-The API publishes an OpenAPI contract. The web repository includes unit tests for catalogue search and checkout logic, component tests for seller and admin flows, and integration tests that connect the UI to the API client through mocked HTTP. The engineering documentation includes setup instructions for running the web app, API and Supabase locally.
+I test search and checkout logic separately from the React components. Integration tests exercise the seller interface through the real session client with HTTP responses mocked. Testing against live Supabase is a separate step.
 
-[Read the API contract](https://github.com/MakomaneTau/marketplace-api/blob/main/docs/openapi.yaml) · [Read the web setup and test instructions](https://github.com/MakomaneTau/marketplace-web#readme)
+[Web test suites](https://github.com/MakomaneTau/marketplace-web/tree/main/tests) · [Integration walkthrough](https://github.com/MakomaneTau/marketplace-web/blob/main/docs/API_INTEGRATION.md)

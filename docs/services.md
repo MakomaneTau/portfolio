@@ -1,4 +1,6 @@
-# Freelance services
+---
+title: Freelance work
+---
 
 I’m open to projects with small businesses and independent brands.
 
@@ -6,4 +8,4 @@ I’m open to projects with small businesses and independent brands.
 - **Web applications and APIs.** Build applications with account workflows, searchable catalogues or database-backed services. [See the Student Marketplace](projects/marketplace.md).
 - **Business automation.** Build internal tools for repeated administrative tasks such as invoice creation and document generation. [See Invoice Studio](projects/invoice-generator.md).
 
-[Get in touch](contact.md){ .md-button .md-button--primary }
+[Get in touch](contact.md){ .primary }

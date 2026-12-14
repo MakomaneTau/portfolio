@@ -1,16 +1,22 @@
-# GlobeTalk
+---
+title: GlobeTalk
+kind: Final-year team project
+stack: React, Express, Firebase, Jest
+description: An anonymous pen-pal app where a letter takes time to arrive. I worked on reporting, API documentation and server tests.
+---
 
-GlobeTalk was a final-year team project inspired by postal pen pals. Users can match with people across cultures and exchange text letters that become visible after a delay. Public profiles use anonymous identifiers.
+For our final-year project at Wits, we built a way to meet a pen pal and exchange letters online. We deliberately added a wait between sending a letter and receiving it.
 
-## My contributions
+[Team repository](https://github.com/usmiso/GlobeTalk){ .primary }
 
-- Implemented the reporting interface and updated reporting behaviour.
-- Expanded server testing for the Express API.
-- Added Swagger and OpenAPI documentation for the API.
+## My part of the project
 
-## How it works
+I worked on the reporting interface, updated server tests and added Swagger documentation. These are three examples of my work in the team repository.
 
-The Next.js frontend connects to an Express service that uses Firebase Authentication and Firestore. The application supports anonymous profiles, language and timezone preferences, a threaded inbox, blocking and moderation. Letters carry a delivery timestamp so they can be shown at the scheduled time.
+- [Building the reports interface](https://github.com/usmiso/GlobeTalk/commit/e345fbf5b3d243ba4eb0bbcee7afe90f49591a8a)
+- [Testing the server and updating reporting](https://github.com/usmiso/GlobeTalk/commit/cc72198ffeca928ef7d639f01fb378ca5ffc9e9b)
+- [Documenting the API with OpenAPI and Swagger](https://github.com/usmiso/GlobeTalk/commit/7e1b8f5e3a18e4da76798ad9cd0975f37abd736a)
 
-[Team repository](https://github.com/usmiso/GlobeTalk){ .md-button .md-button--primary }
-[Reporting interface](https://github.com/usmiso/GlobeTalk/commit/e345fbf5b3d243ba4eb0bbcee7afe90f49591a8a) · [Server testing and reporting changes](https://github.com/usmiso/GlobeTalk/commit/cc72198ffeca928ef7d639f01fb378ca5ffc9e9b) · [API documentation contribution](https://github.com/usmiso/GlobeTalk/commit/7e1b8f5e3a18e4da76798ad9cd0975f37abd736a)
+## Anonymity and moderation
+
+Two pen pals see anonymous profiles. The service still needs to identify an account when someone reports a letter or blocks a match. We used Firebase Authentication for account identity and Firestore for profiles, matches and messages. The public profile carries an anonymous identifier.

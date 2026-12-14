@@ -1,55 +1,27 @@
-site_name: Makomane Tau | Portfolio
-site_description: Portfolio of Makomane Tau, a Computer Science graduate with Data Science Honours and AWS internship experience.
+site_name: Makomane Tau
 site_url: https://makomanetau.github.io/portfolio/
-repo_url: https://github.com/MakomaneTau/portfolio
-repo_name: MakomaneTau/portfolio
+site_description: Software engineer in South Africa. Former AWS intern, Computer Science graduate and Data Science Honours graduate. Explore AIVA, Student Marketplace and my work with Real Is Rare.
 theme:
-  name: material
-  features:
-    - navigation.tabs
-    - navigation.sections
-    - navigation.top
-    - search.highlight
-    - content.code.copy
-  palette:
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
-      toggle:
-        icon: material/weather-sunny
-        name: Switch to dark mode
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
-      toggle:
-        icon: material/weather-night
-        name: Switch to light mode
+  name: null
+  custom_dir: theme
+plugins: []
 markdown_extensions:
-  - admonition
   - attr_list
-  - md_in_html
   - tables
-  - pymdownx.highlight
-  - pymdownx.emoji:
-      emoji_index: !!python/name:material.extensions.emoji.twemoji
-      emoji_generator: !!python/name:material.extensions.emoji.to_svg
-  - pymdownx.superfences:
-      custom_fences:
-        - name: mermaid
-          class: mermaid
-          format: !!python/name:pymdownx.superfences.fence_code_format
-  - pymdownx.tabbed
-  - pymdownx.details
-extra_javascript:
-  - https://unpkg.com/mermaid@10/dist/mermaid.min.js
+  - fenced_code
 nav:
   - Home: index.md
   - Projects:
-      - Overview: projects/index.md
-      - Student Marketplace: projects/marketplace.md
+      - All projects: projects/index.md
       - AIVA: projects/aiva.md
+      - Student Marketplace: projects/marketplace.md
       - GlobeTalk: projects/globetalk.md
       - Real Is Rare Apparel: projects/real-is-rare.md
       - Invoice Studio: projects/invoice-generator.md
-  - Skills: skills.md
   - About: about.md
+  - Skills: skills.md
   - Services: services.md
   - Contact: contact.md
+extra:
+  github: https://github.com/MakomaneTau
+  linkedin: https://www.linkedin.com/in/makomane-tau-b74918259/

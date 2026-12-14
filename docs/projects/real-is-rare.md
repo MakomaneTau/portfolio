@@ -1,15 +1,21 @@
-# Real Is Rare Apparel
+---
+title: Real Is Rare Apparel
+kind: Live storefront
+stack: Shopify, Liquid, JavaScript, CSS
+description: A South African streetwear storefront that links campaign photography to the pieces in each look.
+---
 
-I customised the Shopify storefront for a South African streetwear brand using the Atelier theme. The work focused on presenting clothing drops and collections while giving shoppers a clear route from campaign imagery to product pages.
+I worked on the Shopify theme for Real Is Rare Apparel. One question guided the homepage work. If someone likes the outfit in a campaign photo, how quickly can they find the pieces?
 
-## Storefront work
+[Visit the store](https://realisrareapparel.com/){ .primary }
+[Theme source](https://github.com/MakomaneTau/real-is-rare-theme)
 
-- Drop announcements and editorial collection layouts give new releases a dedicated place on the home page.
-- The “Shop the look” section connects campaign imagery to individual product listings.
-- Product-page fit information and quick-add interactions support shopping decisions.
-- Liquid sections, blocks and JSON templates keep campaign content editable in Shopify’s theme editor.
+## From campaign to product
 
-[Visit the live storefront](https://realisrareapparel.com/){ .md-button .md-button--primary }
-[Browse the theme source](https://github.com/MakomaneTau/real-is-rare-theme){ .md-button }
+I customised Shopify’s Atelier theme with collection layouts, drop announcements and a “Shop the look” section. A shopper can go from the photograph to the individual products, check fit details and choose what to add to their cart.
 
-The brand also has a separate [internal invoice studio](invoice-generator.md).
+## Keeping the store editable
+
+The clothing changes more often than the layout. Liquid sections, blocks and JSON templates let the brand change campaign content in Shopify’s theme editor.
+
+I also built [Invoice Studio](invoice-generator.md) for the business.

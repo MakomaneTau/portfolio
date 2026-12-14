@@ -1,9 +1,31 @@
-# About
+---
+title: Makomane Tau
+description: My software engineering experience, education and selected work.
+---
 
-I’m Makomane Tau, a Computer Science graduate from the University of the Witwatersrand. I completed Honours in Data Science and interned at Amazon Web Services from December 2025 to February 2026.
+Software engineer based in South Africa. I build web applications, backend services and local AI tools.
 
-I’m interested in how software and data can solve everyday problems for people and businesses. In the [Student Marketplace](projects/marketplace.md), that meant designing how a catalogue, seller tools and a separate API fit together. On [GlobeTalk](projects/globetalk.md), a final-year team project, I contributed to reporting, server tests and API documentation.
+## Experience
 
-I’m exploring graduate roles in software engineering, data analytics and data science. I’m also open to freelance web development, Shopify and business automation projects.
+**Software Development Engineer Intern · Amazon Web Services**
 
-[Contact me](contact.md){ .md-button .md-button--primary }
+December 2025 – February 2026
+
+I helped migrate an internal developer tool from a legacy website to a new platform. I worked with engineers who relied on the tool in their day-to-day work.
+
+## Education
+
+- **BSc Honours in IT, Data Science** · Eduvos, 2026
+- **BSc Computer Science** · University of the Witwatersrand, 2023–2025
+
+## Selected work
+
+- [AIVA](projects/aiva.md) · A local assistant with voice input, conversation history and approval prompts.
+- [Student Marketplace](projects/marketplace.md) · A Next.js storefront and Express API backed by PostgreSQL.
+- [GlobeTalk](projects/globetalk.md) · A team project where I worked on reporting, tests and API documentation.
+
+## Technical skills
+
+Python, TypeScript, JavaScript, SQL, React, Next.js, FastAPI, Express, PostgreSQL, SQLite, Firebase, Git, Docker and GitHub Actions.
+
+[GitHub](https://github.com/MakomaneTau) · [LinkedIn](https://www.linkedin.com/in/makomane-tau-b74918259/)

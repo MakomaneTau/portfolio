@@ -1,4 +1,6 @@
-# Skills
+---
+title: Technical skills
+---
 
 | Area | Skills | Where I used them |
 | --- | --- | --- |

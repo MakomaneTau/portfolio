@@ -1,6 +1,8 @@
-# Contact
+---
+title: Get in touch
+---
 
-Reach out on LinkedIn about graduate opportunities in software engineering, data analytics or data science, or about freelance web development and Shopify work.
+I’m based in South Africa and open to graduate roles in software engineering, analytics and data science. The easiest way to reach me is through LinkedIn.
 
-[Connect on LinkedIn](https://za.linkedin.com/in/makomane-tau-b74918259){ .md-button .md-button--primary }
-[View my GitHub profile](https://github.com/MakomaneTau){ .md-button }
+[Message me on LinkedIn](https://www.linkedin.com/in/makomane-tau-b74918259/){ .primary }
+[GitHub](https://github.com/MakomaneTau)
