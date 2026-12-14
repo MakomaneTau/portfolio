@@ -30,8 +30,5 @@ I asked AIVA for my last two prompts. It gave me one of my questions and one of 
 
 [Recall tests](https://github.com/MakomaneTau/AIVA/blob/main/backend/tests/test_recall.py) · [Approval tests](https://github.com/MakomaneTau/AIVA/blob/main/backend/tests/conversation_tools_e2e/test_approval_workflows.py)
 
-## What I’ve tested
-
-On 13 December 2026, a Windows development build passed 253 tests with live Ollama enabled. That run exercised the local model and chat endpoints. Microphone and speaker behaviour, console interruption and spoken approvals still need hands-on testing on Windows.
 
 [Testing notes and environments](https://github.com/MakomaneTau/AIVA/blob/main/documentation/content/testing.md)

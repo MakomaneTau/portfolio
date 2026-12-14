@@ -1,21 +1,25 @@
 ---
 title: Real Is Rare Apparel
-kind: Live storefront
+kind: Shopify development
 stack: Shopify, Liquid, JavaScript, CSS
-description: A South African streetwear storefront that links campaign photography to the pieces in each look.
+description: I customised the Shopify theme for Real Is Rare Apparel, working on the homepage, product pages and collection layouts.
 ---
 
-I worked on the Shopify theme for Real Is Rare Apparel. One question guided the homepage work. If someone likes the outfit in a campaign photo, how quickly can they find the pieces?
+I developed and maintain the Shopify store for Real Is Rare Apparel, a South African streetwear brand. My work covered the storefront, checkout, payments and delivery.
 
 [Visit the store](https://realisrareapparel.com/){ .primary }
-[Theme source](https://github.com/MakomaneTau/real-is-rare-theme)
+[View the theme source](https://github.com/MakomaneTau/real-is-rare-theme)
 
-## From campaign to product
+## Storefront development
 
-I customised Shopify’s Atelier theme with collection layouts, drop announcements and a “Shop the look” section. A shopper can go from the photograph to the individual products, check fit details and choose what to add to their cart.
+I customised the homepage, product pages and collection layouts using Liquid, CSS and JavaScript. I used reusable Shopify sections and blocks so the brand could update product features, imagery and campaign content through the theme editor.
 
-## Keeping the store editable
+## Payments and delivery
 
-The clothing changes more often than the layout. Liquid sections, blocks and JSON templates let the brand change campaign content in Shopify’s theme editor.
+I connected Shopify to Yoco for online payments and integrated a courier service for order fulfilment. I checked how the pieces worked together, from adding a product to the cart and completing checkout to processing the order for delivery.
+
+## Ongoing maintenance
+
+I update the theme and store settings, troubleshoot issues and check key shopping flows after changes. That includes making sure customers can find products, complete payment and select a delivery option.
 
 I also built [Invoice Studio](invoice-generator.md) for the business.

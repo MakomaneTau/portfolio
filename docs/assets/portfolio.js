@@ -122,7 +122,7 @@ function setupSculpture(canvas) {
     mesh.faces.sort((a, b) => a.depth - b.depth);
     pen.lineJoin = "round";
     pen.lineWidth = Math.max(0.68, scale * 0.012);
-    pen.strokeStyle = "#214ae5";
+    pen.strokeStyle = "#82a8ff";
     for (const face of mesh.faces) {
       pen.beginPath();
       for (const index of face.indices) {
@@ -130,7 +130,7 @@ function setupSculpture(canvas) {
         pen.lineTo(left + point[0], top + point[1]);
       }
       pen.closePath();
-      pen.fillStyle = face.depth < -0.5 ? "#b2c3ff" : face.depth < 0.45 ? "#d4dfff" : "#edf2ff";
+      pen.fillStyle = face.depth < -0.5 ? "#172645" : face.depth < 0.45 ? "#203863" : "#294779";
       pen.fill();
       pen.stroke();
     }
