@@ -1,24 +1,31 @@
-# About Me
+---
+title: Makomane Tau
+description: My software engineering experience, education and selected work.
+---
 
-I'm a Computer Science graduate from the **University of the Witwatersrand** with a growing focus on software engineering.
+Software engineer based in South Africa. I build web applications, backend services and local AI tools.
 
-I enjoy building applications that solve practical problems and learning by working through the full development process—from understanding requirements and designing a solution to implementing, testing and deploying it.
+## Experience
 
-## What I'm interested in
+**Software Development Engineer Intern · Amazon Web Services**
 
-- Software engineering
-- Full-stack development
-- Backend systems and APIs
-- E-commerce technology
-- Business automation
-- Building products for real users
+December 2025 – February 2026
 
-## How I approach development
+I helped migrate an internal developer tool from a legacy website to a new platform. I worked with engineers who relied on the tool in their day-to-day work.
 
-I don't assume I know everything. I prefer to understand the problem, investigate available approaches and learn what I need to build the solution properly.
+## Education
 
-My projects have pushed me into different areas of development, from Firebase and asynchronous messaging to PostgreSQL APIs, Docker, Shopify and business tooling.
+- **BSc Honours in IT, Data Science** · Eduvos, 2026
+- **BSc Computer Science** · University of the Witwatersrand, 2023–2025
 
-## Career
+## Selected work
 
-I'm looking for opportunities where I can continue developing as a **software engineer**, while also remaining open to freelance projects and collaborations where I can build useful digital solutions.
+- [AIVA](projects/aiva.md) · A local assistant with voice input, conversation history and approval prompts.
+- [Student Marketplace](projects/marketplace.md) · A Next.js storefront and Express API backed by PostgreSQL.
+- [GlobeTalk](projects/globetalk.md) · A team project where I worked on reporting, tests and API documentation.
+
+## Technical skills
+
+Python, TypeScript, JavaScript, SQL, React, Next.js, FastAPI, Express, PostgreSQL, SQLite, Firebase, Git, Docker and GitHub Actions.
+
+[GitHub](https://github.com/MakomaneTau) · [LinkedIn](https://www.linkedin.com/in/makomane-tau-b74918259/)

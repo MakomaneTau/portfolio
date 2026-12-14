@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% set home = page.is_homepage %}
+  {% set project = page.meta.kind is defined %}
+  {% set title = page.title if home else page.title ~ " | Makomane Tau" %}
+  {% if page.url == 'about/' %}{% set title = 'Makomane Tau | CV' %}{% endif %}
+  {% set description = page.meta.description or config.site_description %}
+  <title>{{ title | e }}</title>
+  <meta name="description" content="{{ description | e }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ title | e }}">
+  <meta property="og:description" content="{{ description | e }}">
+  <meta property="og:url" content="{{ page.canonical_url }}">
+  <link rel="canonical" href="{{ page.canonical_url }}">
+  <link rel="icon" href="{{ 'assets/favicon.svg' | url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ 'assets/style.css' | url }}">
+  <noscript><style>.art { display: none; } .hero { display: block; } .bio p:not(.role) { max-width: 640px; }</style></noscript>
+  <script defer src="{{ 'assets/portfolio.js' | url }}"></script>
+</head>
+<body>
+  {% set root = '' if home else ('.' | url) ~ '/' %}
+  {% set projects = nav.items[1].children[1:] %}
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="wrap bar">
+      <a class="brand" href="{{ '.' | url }}" aria-label="Makomane Tau home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Makomane Tau</a>
+      <nav aria-label="Main">
+        <a href="{{ root }}#projects">Projects</a>
+        <a href="{{ root }}#experience">Experience</a>
+        <a href="{{ root }}#about">About</a>
+        <a href="{{ 'about/' | url }}">CV</a>
+      </nav>
+      <a class="contact-link" href="{{ root }}#contact">Get in touch <span aria-hidden="true" class="arrow"></span></a>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    {% if home %}
+    <section class="hero" aria-labelledby="intro">
+      <div class="bio">
+        <div class="availability"><span></span> Open to work</div>
+        <h1 id="intro">Makomane Tau<span>.</span></h1>
+        <p class="role">Software Engineer</p>
+        {{ page.content }}
+        <div class="actions">
+          <a class="primary" href="#projects">View projects <span aria-hidden="true">↓</span></a>
+          <a href="{{ config.extra.github }}">GitHub <span aria-hidden="true" class="arrow"></span></a>
+          <a href="{{ config.extra.linkedin }}">LinkedIn <span aria-hidden="true" class="arrow"></span></a>
+        </div>
+      </div>
+      <div class="art" aria-label="Interactive wireframe" role="group">
+        <canvas id="knot" width="640" height="480" aria-hidden="true"></canvas>
+        <div class="art-controls" hidden>
+          <button type="button" id="spin" aria-label="Pause rotation" title="Pause rotation"><span></span></button>
+          <button type="button" id="change" aria-label="Change shape" title="Change shape">↻</button>
+        </div>
+      </div>
+    </section>
+    {% endif %}
+    {% if home or page.url == 'projects/' %}
+    <section id="projects" class="section work">
+      <div class="section-heading">
+        {% if home %}<h2>Selected work</h2>{% else %}<h1>Projects</h1>{% endif %}
+        <a class="text-link" href="{{ config.extra.github }}?tab=repositories">All repositories <span aria-hidden="true" class="arrow"></span></a>
+      </div>
+      <div class="portfolio-grid">
+        {% for item in projects %}
+        <a href="{{ item.url | url }}" class="project{% if loop.index > 2 %} compact{% endif %}">
+          {% if loop.index <= 2 %}{% include "cover.html" %}{% endif %}
+          <div class="project-body">
+            <h3>{{ item.title }} <span aria-hidden="true" class="arrow"></span></h3>
+            <p>{{ item.meta.description }}</p>
+            <div class="stack">{{ item.meta.stack | replace(', ', ' · ') }}</div>
+          </div>
+        </a>
+        {% endfor %}
+      </div>
+    </section>
+    {% if home %}
+    <section id="experience" class="section split">
+      <h2>Experience</h2>
+      <div class="job">
+        <p class="date">Dec 2025 – Feb 2026</p>
+        <h3>Amazon Web Services</h3>
+        <strong>Software Development Engineer Intern</strong>
+        <p>I helped move an internal developer tool from a legacy website to a new platform. I worked with the engineering team to carry over the workflows developers relied on each day.</p>
+      </div>
+    </section>
+    <section id="about" class="section split">
+      <h2>About me</h2>
+      <div class="about-copy">
+        <p>I’m based in South Africa. I studied Computer Science at the University of the Witwatersrand and completed my Honours in IT specialising in Data Science at Eduvos.</p>
+        <p>I like building things around problems I’ve run into myself. At Wits, that meant trying to find a listing buried in a campus group chat. With AIVA, it was figuring out why my assistant kept interrupting itself.</p>
+        <div class="actions"><a class="text-link" href="{{ 'about/' | url }}">View CV <span aria-hidden="true">→</span></a><a class="text-link" href="{{ 'skills/' | url }}">Technical skills <span aria-hidden="true">→</span></a></div>
+      </div>
+    </section>
+    {% endif %}
+    {% else %}
+    <article class="detail">
+      <a class="back" href="{{ root }}{% if project %}#projects{% endif %}">← {% if project %}All projects{% else %}Home{% endif %}</a>
+      {% if project %}<p class="eyebrow">{{ page.meta.kind }}</p>{% endif %}
+      <h1>{{ page.title }}</h1>
+      {% if project %}<div class="stack">{{ page.meta.stack | replace(', ', ' · ') }}</div>{% endif %}
+      {% if page.url == 'about/' %}<button type="button" id="print" hidden>Print or save CV <span aria-hidden="true">↓</span></button>{% endif %}
+      <div class="prose">{{ page.content }}</div>
+      {% if project %}
+        {% for item in projects %}
+          {% if item.url == page.url %}
+          {% set next = projects[loop.index % (projects | length)] %}
+          <a class="next" href="{{ next.url | url }}">Next project <strong>{{ next.title }} →</strong></a>
+          {% endif %}
+        {% endfor %}
+      {% endif %}
+    </article>
+    {% endif %}
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      {% if page.url != 'contact/' %}
+      <div class="split contact">
+        <h2>Get in touch</h2>
+        <div>
+          <p>I’m open to graduate roles in software engineering, data analytics and data science.</p>
+          <div class="actions"><a href="{{ config.extra.linkedin }}">LinkedIn <span aria-hidden="true" class="arrow"></span></a><a href="{{ config.extra.github }}">GitHub <span aria-hidden="true" class="arrow"></span></a></div>
+        </div>
+      </div>
+      {% endif %}
+      <div class="end"><span>© {{ build_date_utc.year }} Makomane Tau</span><a href="{{ 'services/' | url }}">Freelance work</a><a href="#main">Back to top ↑</a></div>
+    </div>
+  </footer>
+</body>
+</html>

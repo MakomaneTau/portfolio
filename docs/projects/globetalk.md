@@ -1,76 +1,22 @@
-# GlobeTalk
+---
+title: GlobeTalk
+kind: Final-year team project
+stack: React, Express, Firebase, Jest
+description: An anonymous pen-pal app where a letter takes time to arrive. I worked on reporting, API documentation and server tests.
+---
 
-## Story behind the project
+For our final-year project at Wits, we built a way to meet a pen pal and exchange letters online. We deliberately added a wait between sending a letter and receiving it.
 
-This was my final-year project, inspired by the traditional idea of having a pen pal. The goal was to digitize that social experience by creating a virtual pen pal system that connects random users with one another.
+[Team repository](https://github.com/usmiso/GlobeTalk){ .primary }
 
-The project aimed to recreate the feeling of building a real connection through written communication, while making the experience more accessible in a modern digital environment.
+## My part of the project
 
-## Anonymous Global Pen-Pal Platform
+I worked on the reporting interface, updated server tests and added Swagger documentation. These are three examples of my work in the team repository.
 
-GlobeTalk is an anonymous pen-pal platform designed to help people make cross-cultural connections through asynchronous letter exchanges.
+- [Building the reports interface](https://github.com/usmiso/GlobeTalk/commit/e345fbf5b3d243ba4eb0bbcee7afe90f49591a8a)
+- [Testing the server and updating reporting](https://github.com/usmiso/GlobeTalk/commit/cc72198ffeca928ef7d639f01fb378ca5ffc9e9b)
+- [Documenting the API with OpenAPI and Swagger](https://github.com/usmiso/GlobeTalk/commit/7e1b8f5e3a18e4da76798ad9cd0975f37abd736a)
 
-Instead of conventional real-time social messaging, users can be matched with people around the world and exchange letters that are delivered after a configurable delay.
+## Anonymity and moderation
 
-### Technology
-
-- **Frontend:** Next.js, React, Tailwind CSS
-- **Backend:** Express / application API functionality
-- **Authentication:** Firebase Auth
-- **Database:** Firestore
-- **Testing:** Jest, Testing Library
-- **Deployment:** Netlify
-
-### Key functionality
-
-- Anonymous user profiles
-- Global matchmaking
-- Language and timezone preferences
-- Asynchronous letter delivery
-- Threaded inbox and composition
-- Reporting and moderation
-- Blocking and safety controls
-- Account deletion
-- Cultural profile information
-
-### Data and privacy
-
-The application was designed around anonymity. Public-facing profiles use anonymous identifiers rather than publishing personal names or email addresses.
-
-The system separates internal authentication identifiers from information exposed to other users.
-
-### Architecture
-
-```text
-Next.js / React
-       |
-       v
-Application API
-       |
-       +---- Firebase Auth
-       +---- Firestore
-       |
-       v
-Messaging / Matchmaking / Moderation
-```
-
-A delayed-delivery workflow allows messages to become visible at a scheduled time rather than immediately.
-
-### Engineering lessons
-
-GlobeTalk gave me experience working with:
-
-- Authentication flows
-- NoSQL data modelling
-- API boundaries
-- Asynchronous application behaviour
-- Moderation and reporting
-- Testing frontend behaviour
-- CI and deployment
-- Privacy-oriented product design
-
-[View repository](https://github.com/usmiso/GlobeTalk){ .md-button }
-
-## Why this project matters
-
-GlobeTalk demonstrates my ability to take a product concept beyond a static interface and build the **application logic, data model, user flows and supporting infrastructure** needed to make it functional.
+Two pen pals see anonymous profiles. The service still needs to identify an account when someone reports a letter or blocks a match. We used Firebase Authentication for account identity and Firestore for profiles, matches and messages. The public profile carries an anonymous identifier.

@@ -1,32 +1,21 @@
-# Real Is Rare Apparel
+---
+title: Real Is Rare Apparel
+kind: Live storefront
+stack: Shopify, Liquid, JavaScript, CSS
+description: A South African streetwear storefront that links campaign photography to the pieces in each look.
+---
 
-## Custom E-Commerce Experience
+I worked on the Shopify theme for Real Is Rare Apparel. One question guided the homepage work. If someone likes the outfit in a campaign photo, how quickly can they find the pieces?
 
-Real Is Rare Apparel is an e-commerce project built around a clothing brand, with the focus on customising the online shopping experience rather than relying entirely on a default store theme.
+[Visit the store](https://realisrareapparel.com/){ .primary }
+[Theme source](https://github.com/MakomaneTau/real-is-rare-theme)
 
-### Technology
+## From campaign to product
 
-- Shopify
-- Liquid
-- HTML/CSS
-- JavaScript
+I customised Shopify’s Atelier theme with collection layouts, drop announcements and a “Shop the look” section. A shopper can go from the photograph to the individual products, check fit details and choose what to add to their cart.
 
-### Focus
+## Keeping the store editable
 
-- Custom storefront presentation
-- Brand-focused e-commerce design
-- Shopify theme development
-- Product-focused user experience
-- Adaptation of a commerce platform to a specific business
+The clothing changes more often than the layout. Liquid sections, blocks and JSON templates let the brand change campaign content in Shopify’s theme editor.
 
-### Business perspective
-
-An independent clothing brand needs more than a technically functional store. The storefront needs to communicate the brand, present products clearly and create a frictionless path from discovery to purchase.
-
-This project explores the intersection between **software development, e-commerce and business requirements**.
-
-[View repository](https://github.com/MakomaneTau/real-is-rare-theme){ .md-button }
-
-## Why this project matters
-
-This project demonstrates that I can work within an established platform such as Shopify while still using development skills to customise the experience for a specific business.
+I also built [Invoice Studio](invoice-generator.md) for the business.

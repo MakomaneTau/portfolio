@@ -1,0 +1,16 @@
+{% if item.url == 'projects/aiva/' %}
+<div class="cover sound" aria-hidden="true">
+  <canvas id="wave" width="1000" height="480"></canvas>
+  <div class="aiva-title">AIVA</div>
+  <span class="version">v0.1.0-beta.1</span>
+</div>
+{% else %}
+<div class="cover market" aria-hidden="true">
+  <div class="shop">
+    <div class="shop-header"><i></i>Marketplace <span></span><b></b></div>
+    <div class="shop-title">Find it on campus.</div>
+    <div class="search">Search products</div>
+    <div class="listings"><div class="book"></div><div class="headphones"></div><div class="bag"></div></div>
+  </div>
+</div>
+{% endif %}

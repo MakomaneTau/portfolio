@@ -1,37 +1,20 @@
-# Invoice Generator
+---
+title: Invoice Studio
+kind: Internal business tool
+stack: Next.js, TypeScript, Firebase
+description: A private invoicing tool for Real Is Rare, with local drafts, an A4 preview and invoice history.
+---
 
-## Business Tooling & Automation
+I built Invoice Studio for [Real Is Rare Apparel](real-is-rare.md). It gives one authorised user a workspace for preparing invoices in rand, checking the A4 layout and downloading a PDF.
 
-Invoice Generator is a software project focused on a common business workflow: producing professional invoices without manually creating each document from scratch.
+[Source and setup](https://github.com/MakomaneTau/invoice-generator){ .primary }
 
-### Focus
+## When does a draft become an invoice?
 
-- Invoice creation
-- Structured business data
-- Document generation
-- Repeatable administrative workflows
-- TypeScript application development
+The editor saves unfinished drafts in the browser. The operator can duplicate a draft, change line items or check the live preview without creating an official record.
 
-### Why I built it
+When the operator selects **Download PDF**, the app validates the invoice and prepares the PDF in memory. The server archives the record in Firestore before the browser starts the download. If the download is interrupted, the operator can retrieve it from history.
 
-Small businesses often spend time repeating tasks that can be represented as structured data and automated.
+## Access and corrections
 
-Invoice generation is a good example: customer details, products/services, quantities, prices, totals and invoice metadata can be captured once and transformed into a consistent document.
-
-### Engineering perspective
-
-```text
-Business workflow
-       ↓
-Structured data
-       ↓
-Application logic
-       ↓
-Generated business document
-```
-
-[View repository](https://github.com/MakomaneTau/invoice-generator){ .md-button }
-
-## Why this project matters
-
-This project connects software development with my interest in **business automation**—building small, useful systems that save people time and reduce manual work.
+Firebase Authentication limits the workspace to the configured operator. Reusing an invoice number triggers a conflict check, and replacing an existing record requires confirmation.
